@@ -49,7 +49,8 @@ In firewall page of vm instance enable port 8600
 ## Object detection download and setup 
 * git clone https://github.com/prasadmlexpert/objectidentificationvideo.git
 * cd objectidentificationvideo/Deployment/
-* 
+* pip install gdown
+* gdown 18zZCzMM9Fl7VXFHefMBxD9qSkSc5BEwK
 * docker compose build
 * docker compose up 
 
