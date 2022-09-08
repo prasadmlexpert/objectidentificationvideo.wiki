@@ -49,6 +49,7 @@ In firewall page of vm instance enable port 8600
 ## Object detection download and setup 
 * git clone https://github.com/prasadmlexpert/objectidentificationvideo.git
 * cd objectidentificationvideo/Deployment/
+* 
 * docker compose build
 * docker compose up 
 
@@ -62,6 +63,6 @@ Open one more gcloud and connect to VM via ssh as mentioned above
 
 ![image](https://user-images.githubusercontent.com/60912390/189021387-eab96184-e9d4-40b7-9a59-299df2e9ad26.png)
 
-upload image or video to identify objects
+https://www.youtube.com/embed/hZiSBtU1BBo
 
 The docker in deployment is cloned from https://github.com/GoldVelvet/YOLOv5-fastapi-celery-redis-rabbitmq.
